@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DualView — Multi-device preview</title>
+<link rel="icon" href="icons/icon-32.png"><link rel="stylesheet" href="preview.css"></head>
+<body>
+<header>
+  <div class="brand"><div class="logo">D</div>
+    <div><h1>DualView</h1><p>Mobile · tablet · desktop — one page, every screen</p></div></div>
+  <form id="urlForm">
+    <input id="url" type="text" placeholder="Paste any website URL…  e.g. https://example.com" spellcheck="false">
+    <button class="primary" type="submit">Preview</button>
+  </form>
+</header>
+<div class="toolbar">
+  <div class="group presets">
+    <button data-preset="trio">Responsive trio</button>
+    <button data-preset="phones">Phones</button>
+    <button data-preset="all">Phone + tablet + desktop</button>
+  </div>
+  <div class="group">
+    <div class="addwrap">
+      <button id="addBtn" class="accent">＋ Add device</button>
+      <div class="menu" id="addMenu" hidden>
+        <input id="deviceSearch" type="text" placeholder="Search devices…">
+        <div id="deviceList"></div>
+        <div class="custom">
+          <input id="cw" type="number" min="200" max="3840" placeholder="Width">
+          <span>×</span>
+          <input id="ch" type="number" min="200" max="2560" placeholder="Height">
+          <button id="addCustom">Add custom</button>
+        </div>
+      </div>
+    </div>
+    <label>Zoom <select id="zoom">
+      <option value="fit">Fit height</option><option value="0.5">50%</option>
+      <option value="0.75">75%</option><option value="1">100%</option>
+    </select></label>
+    <button id="rotateAll" title="Rotate all devices">⟳ Rotate all</button>
+    <button id="reloadAll" title="Reload all devices">↻ Reload all</button>
+    <button id="mobileBtn" title="True mobile mode: frames load the mobile/app layout, like a real phone">📱 Mobile mode</button>
+    <button id="syncBtn" title="Synced scrolling (asks for site access only when turned on)">⇅ Sync scroll</button>
+    <button id="backdropBtn" title="Toggle dark / light backdrop">◐ Backdrop</button>
+  </div>
+</div>
+<div class="notice" id="notice" hidden></div>
+<main id="stage"></main>
+<footer>DualView runs 100% locally — no login, no tracking. Sites that block embedding (X-Frame-Options / CSP) cannot load in frames; use the ⧉ window button on a device to open it in a real device-sized window instead.</footer>
+<script src="devices.js"></script><script src="mobile-config.js"></script><script src="preview.js"></script>
+</body></html>

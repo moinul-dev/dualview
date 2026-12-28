@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>DualView options</title>
+<link rel="stylesheet" href="popup.css">
+<style>body{width:auto;max-width:560px;margin:40px auto;padding:28px;border-radius:20px}
+label{display:flex;justify-content:space-between;align-items:center;margin:16px 0;font-size:14px}
+button{margin-top:18px}</style></head>
+<body>
+<header><div class="logo">D</div><div><h1>DualView options</h1><p>Saved locally in your browser only</p></div></header>
+<label>Default device <select id="defaultDevice"></select></label>
+<label>Frame style <select id="frameStyle">
+<option value="notch">Notch</option><option value="punch">Punch-hole</option><option value="minimal">Minimal</option>
+</select></label>
+<label>Sync scrolling by default <input type="checkbox" id="sync"></label>
+<label>True mobile mode (phone frame = real phone to sites) <input type="checkbox" id="mobileMode"></label>
+<button class="secondary" id="enableMobile">📱 Enable true mobile mode (Allow site access)</button>
+<p id="mobileStatus" style="font-size:13px;color:#9ca3af"></p>
+<button class="primary" id="save">Save</button>
+<button class="secondary" id="clear">Clear saved favourites &amp; recents</button>
+<footer id="msg"></footer>
+<script src="devices.js"></script><script src="options.js"></script>
+</body></html>

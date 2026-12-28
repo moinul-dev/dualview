@@ -1,0 +1,64 @@
+{
+  "action": {
+    "default_icon": {
+      "128": "icons/icon-128.png",
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "DualView \u2014 Mobile & Desktop Preview"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "open-preview": {
+      "description": "Open DualView full multi-device preview",
+      "suggested_key": {
+        "default": "Alt+Shift+V",
+        "mac": "Alt+Shift+V"
+      }
+    },
+    "toggle-overlay": {
+      "description": "Toggle DualView phone overlay on this page",
+      "suggested_key": {
+        "default": "Alt+Shift+D",
+        "mac": "Alt+Shift+D"
+      }
+    }
+  },
+  "description": "Preview any website on mobile and desktop together. True mobile mode, phone overlay, multi-device view. No login, no tracking.",
+  "icons": {
+    "128": "icons/icon-128.png",
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png"
+  },
+  "manifest_version": 3,
+  "name": "DualView \u2014 Mobile & Desktop Preview",
+  "optional_host_permissions": [
+    "*://*/*"
+  ],
+  "options_page": "options.html",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "contextMenus",
+    "webNavigation",
+    "declarativeNetRequest"
+  ],
+  "short_name": "DualView",
+  "version": "1.1.0",
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "resources": [
+        "preview.html"
+      ]
+    }
+  ]
+}

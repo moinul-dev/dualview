@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>DualView</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<header>
+  <div class="logo">D</div>
+  <div><h1>DualView</h1><p>Mobile &amp; desktop, side by side</p></div>
+  <span class="badge">FREE · NO LOGIN</span>
+</header>
+<div class="url" id="url" title="">…</div>
+<div class="label">Quick device</div>
+<div class="chips" id="chips"></div>
+<button class="primary" id="overlay">📱 &nbsp;Phone overlay on this page</button>
+<button class="secondary" id="preview">▦ &nbsp;Full multi-device preview</button>
+<button class="secondary" id="window">⧉ &nbsp;Phone-sized window</button>
+<div class="settings">
+  <label>Default device <select id="defaultDevice"></select></label>
+  <label>Frame style
+    <select id="frameStyle">
+      <option value="notch">Notch</option><option value="punch">Punch-hole</option><option value="minimal">Minimal</option>
+    </select></label>
+  <label class="check"><input type="checkbox" id="sync"> Sync scrolling</label>
+  <label class="check"><input type="checkbox" id="mobileMode"> True mobile mode (sites see a real phone)</label>
+</div>
+<button class="secondary" id="enableMobile" hidden>📱 &nbsp;Enable true mobile mode (one Allow)</button>
+<footer>Alt+Shift+D overlay · Alt+Shift+V preview<br>No tracking. Everything runs locally.</footer>
+<script src="devices.js"></script><script src="mobile-config.js"></script><script src="popup.js"></script>
+</body></html>
